@@ -1,0 +1,6 @@
+:root{--canvas:#F6F6F3;--surface:#fff;--ink:#1C211F;--muted:#676D6A;--line:#E3E3DD;--accent:#1D7356}
+@media (prefers-color-scheme:dark){:root{--canvas:#0F1211;--surface:#181C1B;--ink:#EEF1EF;--muted:#9BA3A0;--line:#2B3230;--accent:#4FB58F}}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:17px/1.6 -apple-system,"SF Pro Text",system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding:48px 20px 80px}h1{font-size:34px;line-height:1.15;margin:0 0 8px}h2{font-size:20px;margin:32px 0 8px}
+p,li{color:var(--ink)}.muted{color:var(--muted)}a{color:var(--accent)}nav{display:flex;gap:18px;margin-bottom:32px;font-size:15px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}
